@@ -45,3 +45,9 @@ Filebeat следует сконфигурировать для отправки
 <img width="1736" height="731" alt="3" src="https://github.com/user-attachments/assets/0409b571-7104-4563-ba3f-9d7c2851136b" />
 
 <img width="1675" height="724" alt="4" src="https://github.com/user-attachments/assets/a0a952ad-04cf-4163-a51e-b0f42f984972" />
+
+---
+
+**Доработка ( скриншот логов )**
+
+<img width="1726" height="960" alt="5" src="https://github.com/user-attachments/assets/440fd302-6428-4e50-892a-c3a2a9394298" />
